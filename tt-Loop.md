@@ -5,6 +5,8 @@ or only show the latest post.
 
 style files: `tt-loop-*.hbs`
 
+config files:
+
 used in: Anywhere you would usually put `{{> "loop"}}`
 ```
 {{> "tt-loop"}}
