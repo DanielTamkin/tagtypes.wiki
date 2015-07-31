@@ -1,5 +1,5 @@
 ![tagtypes - by danieltamkin](images/tagtypes-logo.png)
-***
+---
 <p align="center">
   [Documentation](https://github.com/DanielTamkin/tagtypes/wiki/Documentation)
 </p>

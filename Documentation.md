@@ -8,3 +8,7 @@ _The core partial for tagtypes, switches post style Based on tags_
 _switches tag style based on tags_
 ### [tt-Tags](https://github.com/DanielTamkin/tagtypes/wiki/tt-Tags)
 _hides unwanted tags from being shown_
+
+
+
+# Terminologies
