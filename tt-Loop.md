@@ -1,3 +1,5 @@
+![tagtypes Documentation](images/tagtypes-docs.png)
+***
 # `tt-loop`
 Used to replace the standard loop, can individually style each
 post, only show a post with a particular tag,

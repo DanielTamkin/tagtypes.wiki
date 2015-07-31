@@ -1,10 +1,10 @@
 ![tagtypes Documentation](images/tagtypes-docs.png)
----
-#### tt-Loop
+***
+#### [tt-Loop](https://github.com/DanielTamkin/tagtypes/wiki/tt-Loop)
 _Used to replace the standard loop_
-### tt-Post
+### [tt-Post](https://github.com/DanielTamkin/tagtypes/wiki/tt-Post)
 _The core partial for tagtypes, switches post style Based on tags_
-### tt-Tag
+### [tt-Tag](https://github.com/DanielTamkin/tagtypes/wiki/tt-Tag)
 _switches tag style based on tags_
-### tt-Tags
+### [tt-Tags](https://github.com/DanielTamkin/tagtypes/wiki/tt-Tags)
 _hides unwanted tags from being shown_

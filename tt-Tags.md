@@ -1,3 +1,5 @@
+![tagtypes Documentation](images/tagtypes-docs.png)
+***
 ## `tt-tags`
 Works similar to tt-tag in the sense that it hides unwanted tags
 from the loop, tag, post. Basically anywhere you can obtain a tag object
