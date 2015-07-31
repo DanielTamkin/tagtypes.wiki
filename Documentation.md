@@ -1,6 +1,7 @@
 ![tagtypes Documentation](images\tagtypes-docs.png)
 ---
-### tt-loop
-### tt-loop
-### tt-loop
-### tt-loop
+#### tt-Loop
+_Used to replace the standard loop_
+### tt-Post
+### tt-Tag
+### tt-Tags
