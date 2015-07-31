@@ -1,4 +1,4 @@
-![tagtypes Documentation](https://github.com/DanielTamkin/tagtypes/blob/master/screenshots/tagtypes-logo.png)
+![tagtypes Documentation](images/tagtypes-docs.png)
 ---
 #### tt-Loop
 _Used to replace the standard loop_

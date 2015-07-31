@@ -1,4 +1,4 @@
-![tagtypes - by danieltamkin](images\tagtypes-logo.png)
+![tagtypes - by danieltamkin](images/tagtypes-logo.png)
 ---
 <p align="center">
   Documentation
