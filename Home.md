@@ -1,4 +1,4 @@
-![tagtypes by danieltamkin](images/tagtypes-docs.png)
+![tagtypes by danieltamkin](https://github.com/DanielTamkin/tagtypes/blob/master/screenshots/tagtypes-logo.png)
 ***
 [Documentation](https://github.com/DanielTamkin/tagtypes/wiki/Documentation)
 ### What is it?
