@@ -2,8 +2,8 @@
 ***
 # `tt-loop`
 Used to replace the standard loop, can individually style each
-post, only show a post with a particular tag,
-or only show the latest post.
+Iteration. Only show a post with a particular tag,
+or only show the latest Post to be published.
 
 style files: `tt-loop-*.hbs`
 
