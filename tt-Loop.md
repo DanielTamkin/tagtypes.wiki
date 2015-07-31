@@ -1,0 +1,20 @@
+# `tt-loop`
+Used to replace the standard loop, can individually style each
+post, only show a post with a particular tag,
+or only show the latest post.
+
+style files: `tt-loop-*.hbs`
+
+used in: Anywhere you would usually put `{{> "loop"}}`
+```
+{{> "tt-loop"}}
+```
+_Styles each post determined by tag_
+```
+{{> "tt-loop" omit="!other"}}
+```
+_Shows only posts that contain a certain tag, in this case "!other"_
+```
+{{> "tt-loop" latest="true"}}
+```
+_Displays the latest post just like [TrentWalton's front page](trentwalton.com)_
