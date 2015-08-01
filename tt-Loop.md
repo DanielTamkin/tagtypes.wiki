@@ -11,18 +11,25 @@ or only show the latest Post to be published.
 
 style files: `tt-loop-*.hbs`
 
-config files:
+##### by default the two style files are:
+- `tt-loop-default.hbs` - Configured for every normal Iteration
+- `tt-loop-other.hbs` - Configured for the `!other` tag.
 
-used in: Anywhere you would usually put `{{> "loop"}}`
+Standard use:
+```handlebars
+<section class="site-wrapper">
+  {{> "tt-loop"}}
+</section>
 ```
-{{> "tt-loop"}}
+Only Show a Specific Post with a tag you Specify(in this case any post that has "!other")
+```handlebars
+<section class="site-wrapper">
+  {{> "tt-loop" ommit="!other"}}
+</section>
 ```
-_Styles each post determined by tag_
+Show only the latest post:
+```handlebars
+<section class="site-wrapper">
+  {{> "tt-loop" latest="true"}}
+</section>
 ```
-{{> "tt-loop" omit="!other"}}
-```
-_Shows only posts that contain a certain tag, in this case "!other"_
-```
-{{> "tt-loop" latest="true"}}
-```
-_Displays the latest post just like [TrentWalton's front page](trentwalton.com)_
