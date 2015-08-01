@@ -53,3 +53,8 @@ now when you add the `!no-images` tag to a post, Tagtypes will use the style fil
 
 ### Adding a tag to the `tt-loop-settings`
 This process is exactly the same way as any other config, just instead of editing the main partial your editing a diffrent one. A bit Obvious to say it but i just want to elevate any confusion.
+
+
+### A word of caution!
+
+As it is impossible to obtain the whole Post Object from ghost, you may start getting slightly unexpected results unless you think ahead. Lets say you have set "every page ill show two posts", but you have three posts and one of them your ommiting in your `tt-loop`, your going to(depending when the posts were made) only show one post per page. Tricky i know, but until ghost makes it possible to obtain the full unsliced post object, this very annoying bug will exist. 
