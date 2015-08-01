@@ -1,5 +1,9 @@
 ![tagtypes Documentation](images/tagtypes-docs.png)
 ***
+<p align="center">
+  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Home">Home</a> |
+  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Documentation">Documentation</a>
+</p>
 # `tt-loop`
 Used to replace the standard loop, can individually style each
 Iteration. Only show a post with a particular tag,
