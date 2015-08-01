@@ -2,21 +2,24 @@
 ***
 <p align="center">
   <a href="https://github.com/DanielTamkin/tagtypes/wiki/Home">Home</a> |
-  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Documentation">Documentation</a>
+  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Documentation">Documentation</a> | <a href="https://github.com/DanielTamkin/tagtypes/wiki/Config-Files">How to Edit Config Files</a>
 </p>
 # `tt-loop`
-Used to replace the standard loop, can individually style each
-Iteration. Only show a post with a particular tag,
+Used to replace the standard loop, individually styling each
+Iteration, Only show a post with a particular tag,
 or only show the latest Post to be published.
+Used anywhere you would usually use the `{{> "loop"}}` partial.
 
 ##### Config files:
-- `tt-loop-settings.hbs` - Configured for the tag `!tag`
+- `tt-loop-settings.hbs` - Configured for the tag `!other`, by default
 
-_[Learn how to edit config files here]()_
+_[Learn how to edit the `tt-loop-settings` config file](https://github.com/DanielTamkin/tagtypes/wiki/Config-Files)_
 
 ##### By default the two style files are:
-- `tt-loop-default.hbs` - Configured for every normal Iteration
-- `tt-loop-other.hbs` - Configured for the `!other` tag.
+- `tt-loop-default.hbs` - Style for every normal Iteration
+- `tt-loop-other.hbs` - Style for the `!other` tag.
+
+## Syntax
 
 Standard use:
 ```handlebars
