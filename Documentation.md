@@ -1,7 +1,7 @@
 ![tagtypes Documentation](images/tagtypes-docs.png)
 ***
 <p align="center">
-  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Home">Home</a>
+  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Home">Home</a> | <a href="https://github.com/DanielTamkin/tagtypes/wiki/Config-Files">How to Edit Config Files</a>
 </p>
 #### [tt-Loop](https://github.com/DanielTamkin/tagtypes/wiki/tt-Loop)
 _Used to replace the standard loop_

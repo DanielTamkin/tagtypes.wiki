@@ -1,7 +1,7 @@
 ![tagtypes by danieltamkin](https://github.com/DanielTamkin/tagtypes/blob/master/screenshots/tagtypes-logo.png)
 ***
 <p align="center">
-  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Documentation">Documentation</a>
+  <a href="https://github.com/DanielTamkin/tagtypes/wiki/Documentation">Documentation</a> | <a href="https://github.com/DanielTamkin/tagtypes/wiki/Config-Files">How to Edit Config Files</a>
 </p>
 ### What is it?
 Tagtypes is a way to introduce different styled posts, loops and tags for ghost. All determined by the `tag` variable. Just how Wordpress or Drupal can style each post differently, tagtypes allows you to do the same in ghost. Checkout the [docs](https://github.com/DanielTamkin/tagtypes/wiki/Documentation) to learn how to edit Tagtypes.
