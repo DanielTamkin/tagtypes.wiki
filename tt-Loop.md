@@ -27,12 +27,19 @@ Standard use:
   {{> "tt-loop"}}
 </section>
 ```
-Only Show a Specific Post with a tag you Specify(in this case any post that has "!other")
+Only Show a Specific Post with a tag you Specify(in this case any post that has "!other"), remove this tag from your config(`tt-loop-settings`).
+```handlebars
+<section class="site-wrapper">
+  {{> "tt-loop" show="!other"}}
+</section>
+```
+Show everything that comes through the loop, other then a certain tag (in this case `!other`).
 ```handlebars
 <section class="site-wrapper">
   {{> "tt-loop" ommit="!other"}}
 </section>
 ```
+
 Show only the latest post:
 ```handlebars
 <section class="site-wrapper">
