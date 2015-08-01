@@ -9,9 +9,12 @@ Used to replace the standard loop, can individually style each
 Iteration. Only show a post with a particular tag,
 or only show the latest Post to be published.
 
-style files: `tt-loop-*.hbs`
+##### Config files:
+- `tt-loop-settings.hbs` - Configured for the tag `!tag`
 
-##### by default the two style files are:
+_[Learn how to edit config files here]()_
+
+##### By default the two style files are:
 - `tt-loop-default.hbs` - Configured for every normal Iteration
 - `tt-loop-other.hbs` - Configured for the `!other` tag.
 
