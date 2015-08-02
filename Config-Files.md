@@ -7,12 +7,12 @@
 
 # How do i edit Tagtypes?
 
-Tagtypes is Seporated into four main partials, `tt-post`, `tt-tag`, `tt-loop` and `tt-tags`.
+Tagtypes is Seporated into four main partials, `tt-post`, ~~'tt-tag`~~, `tt-loop` and `tt-tags`.
 
 All of they're configs are found within the main partial (other then `tt-loop`).
 
 ### Adding a tag to a config:
-Adding a tag in a config is pretty straight forward. We're going to use `tt-post` as an example lets add a new tag, i want a style that wont render any images, `!no-images` sounds like a good tag to give it.
+Adding a tag in a config is pretty straight forward. We're going to use `tt-post` as an example. Lets add a new tag, i want a style that wont render any images, `!no-images` sounds like a good tag to give it.
 
 ```
 {{#has tag="!other"}}
@@ -57,4 +57,4 @@ This process is exactly the same way as any other config, just instead of editin
 
 ### A word of caution!
 
-As it is impossible to obtain the whole Post Object from ghost, you may start getting slightly unexpected results unless you think ahead. Lets say you have set "every page ill show two posts", but you have three posts and one of them your ommiting in your `tt-loop`, your going to(depending when the posts were made) only show one post per page. Tricky i know, but until ghost makes it possible to obtain the full unsliced post object, this very annoying bug will exist. 
+As it is impossible to obtain the whole Post Object from ghost, you may start getting slightly unexpected results unless you think ahead. Lets say you have set "every page ill show two posts", but you have three posts and one of them your ommiting in your `tt-loop`, your going to(depending when the posts were made) only show one post per page. Tricky i know, but until ghost makes it possible to obtain the full unsliced post object, this very annoying bug will exist.
