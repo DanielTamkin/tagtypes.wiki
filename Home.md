@@ -17,7 +17,7 @@ Tagtypes is a way to introduce different styled posts, loops and tags for ghost.
  ```
  <p align="center">
    <a href="https://github.com/DanielTamkin/tagtypes">
-    <img alt="tagtypes - for ghost" width="400" src="screenshots/tagtypes-builtwith.png"/>
+    <img alt="tagtypes - for ghost" width="400" src="https://github.com/DanielTamkin/tagtypes/blob/master/screenshots/tagtypes-builtwith.png"/>
   </a>
  </p>
  ```
